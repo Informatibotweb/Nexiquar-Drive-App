@@ -7,6 +7,11 @@ prima di lasciare il dispositivo. I file caricati dall'app si vedono sul sito
 e viceversa.
 
 ## Funzioni
+- **Nuove icone estensioni liquid glass** (v1.8.4): create da zero per
+  video, audio, immagini, archivi ZIP/RAR, testo TXT/MD, codice,
+  eseguibili EXE/APK/DEB, ISO, font, modelli 3D ed EPUB, più cartella
+  e file generico; Word/Excel/PowerPoint/PDF usano i loghi app
+  NexiOffice senza nero. Stessa mappa su sito Drive, Android e desktop.
 - **Loghi definitivi senza nero + icone Foto liquid glass** (v1.8.3):
   icone file Word/Excel/PowerPoint/PDF = loghi NexiOffice definitivi
   senza sfondo nero (squircle liquid glass, angoli trasparenti);
