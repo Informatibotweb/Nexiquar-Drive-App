@@ -7,10 +7,12 @@ prima di lasciare il dispositivo. I file caricati dall'app si vedono sul sito
 e viceversa.
 
 ## Funzioni
-- **Loghi NexiOffice senza sfondo nero** (v1.8.2): icone file Word/Excel/
-  PowerPoint/PDF rifatte dai loghi di Mattia rimuovendo gli angoli neri:
-  squircle liquid glass a tutto bordo, colore app fino agli angoli,
-  riflessi speculari, Android e desktop. (v1.8.1 aveva gli angoli neri.)
+- **Loghi definitivi senza nero + icone Foto liquid glass** (v1.8.3):
+  icone file Word/Excel/PowerPoint/PDF = loghi NexiOffice definitivi
+  senza sfondo nero (squircle liquid glass, angoli trasparenti);
+  cartella/immagine/video/archivio rifatte dalle Foto_liquid_glass di
+  Mattia senza nero (anello fotocamera crema, zip argento su viola
+  vivido, cartella su squircle arancione), Android e desktop.
 - **Icona liquid glass per ogni formato** (v1.8.0): aggiunte le icone
   mancanti audio, testo, codice e file generico, coerenti con quelle di
   Mattia (cartella, immagine, PDF, video, archivio, Word, Excel,
